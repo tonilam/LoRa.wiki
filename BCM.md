@@ -1,0 +1,1 @@
+The BCM number of my Raspberry P is BCM2835.
